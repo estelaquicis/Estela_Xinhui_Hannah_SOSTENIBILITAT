@@ -1,7 +1,7 @@
 
 # Sessió 10 – Disseny de guió
 
-**Revisió del guió:** Sessions 11 i 12 – Gravació i edició
+**Revisió del guió:** Sessions 11 i 12 – Gravació i edició.
 
 **Integrants:** Estela, Hannah i Xinhui
 
